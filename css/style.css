@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    margin: 2px;
+}
+body{
+  width: 80% auto;
+  text-align: center;
+  height: 100%;
+}
+img{
+  display: block;
+  margin: 0 auto;
+}
+button{
+  margin-top: 20px;
+  border-radius: 15px;
+  border: none;
+  padding: 10px 40px;
+  font-size: large;
+  cursor: pointer;
+  background-color: rgb(12, 138, 138);
+}
+h3 {
+  margin-top: 20px;
+  font-size: 2rem;
+}
+#advice {
+  font-size: large;
+  margin-top: 40px;
+}
+.list-of-advice{
+  list-style-type: none;
+}
+.second-container{
+  margin-top: 200px;
+}
